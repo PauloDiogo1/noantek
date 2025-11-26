@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noantek - Materiais Elétricos</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100">
+    <!-- Menu de Navegação -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">
+                <img src="img/logo.png" alt="Noantek Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <div class="custom-toggler">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                   
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#marcas">Marcas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#noticias">Notícias & Campanhas</a>
+                    </li>
+
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="#contactos" class="btn btn-orcamento me-3">Solicitar Orçamento</a>
+                    <form class="search-form">
+                        <input type="search" class="search-input" placeholder="Pesquisar..." aria-label="Search">
+                        <button class="search-btn" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO INICIO -->
+    <section id="inicio" class="content-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Coluna do texto (esquerda) -->
+                <div class="col-lg-6 col-md-6 text-content">
+                    <h1 class="display-5 fw-bold mb-4 title-bar">Soluções em Materiais Elétricos</h1>
+                    <p class="lead mb-4">
+                        Há mais de 20 anos fornecendo produtos elétricos de alta qualidade para 
+                        profissionais, indústrias e residências. Qualidade e segurança em primeiro lugar.
+                    </p>
+                    <p class="mb-4">
+                        A Noantek é referência no mercado de materiais elétricos, oferecendo 
+                        uma ampla gama de produtos desde fios e cabos até quadros de distribuição 
+                        e dispositivos de proteção.
+                    </p>
+                  
+                    <div class="d-flex gap-3 btn-group-gap flex-wrap">
+                        <a href="#produtos" class="btn btn-custom">Ver Produtos</a>
+                        <a href="#contactos" class="btn btn-outline-primary">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                
+                <!-- Coluna do carrossel (direita) -->
+                <div class="col-lg-6 col-md-6">
+                    <div id="imageCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#imageCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#imageCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#imageCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="img/Novo Projeto.png" 
+                                     class="d-block w-100 carousel-img" alt="Instalação elétrica profissional">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Instalações Elétricas</h5>
+                                    <p>Produtos de alta qualidade para profissionais</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                     class="d-block w-100 carousel-img" alt="Cabos e fios elétricos">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Cabos e Fios</h5>
+                                    <p>Ampla variedade de condutores elétricos</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/MW140.png" 
+                                     class="d-block w-100 carousel-img" alt="Quadros de distribuição">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Quadros de Distribuição</h5>
+                                    <p>Soluções completas para proteção elétrica</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carrossel de Marcas Infinito com Imagens -->
+            <div class="brands-section">
+                <h2 class="brands-title">As nossas marcas</h2>
+                <p class="text-center lead mb-5">Descubra o universo de parcerias que proporcionan o nosso sucesso</p>
+                <div class="brands-scroll-container">
+                    <!-- Primeira sequência de marcas com imagens -->
+                    <div class="brand-logo-container">
+                        <img src="img/ABB_logo.svg.png" 
+                             alt="WEG" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/bals-logo.png" 
+                             alt="Siemens" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/finder.svg" 
+                             alt="Schneider Electric" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/gavanzzi logo.png" 
+                             alt="Prysmian" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/logo-hager-electricity-brand-electrical-switches-png-favpng-KskSCXtd1H7JLXZU8K4hq3MzU.png" 
+                             alt="3M" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/obo logo.png" 
+                             alt="ABB" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/Logo_Legrand_SA.svg.png" 
+                             alt="Legrand" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/Siemens_AG_logo.svg.png" 
+                             alt="Pirelli" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/Schneider_Electric_2007.svg.png" 
+                             alt="Philips" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/Taistel.png" 
+                             alt="General Electric" class="brand-logo-img">
+                    </div>
+                    
+                    <!-- Repetição para efeito infinito -->
+                    <div class="brand-logo-container">
+                        <img src="img/televes-logo-png-transparent.png" 
+                             alt="WEG" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/gavanzzi logo.png" 
+                             alt="Siemens" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/efapel logo.png" 
+                             alt="Schneider Electric" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/LogoJSL-BIG.png" 
+                             alt="Prysmian" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/ledvance logo.jpeg" 
+                             alt="3M" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/phoenix-contact-1-logo-png-transparent.png" 
+                             alt="ABB" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/filo form logo.png" 
+                             alt="Legrand" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="img/koban logo.png" 
+                             alt="Pirelli" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Philips_logo_new.svg/2560px-Philips_logo_new.svg.png" 
+                             alt="Philips" class="brand-logo-img">
+                    </div>
+                    <div class="brand-logo-container">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/General_Electric_logo.svg/2560px-General_Electric_logo.svg.png" 
+                             alt="General Electric" class="brand-logo-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE NÓS -->
+    <section id="sobre" class="about-section section-dark">
+        <div class="container">
+            <h1 class="text-center mb-5 title-bar">Sobre a Noantek</h1>
+            
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Nossa História</h2>
+                    <p class="lead mb-4">
+                        Fundada em 1998, a Noantek nasceu com a missão de fornecer materiais elétricos 
+                        de alta qualidade com segurança e confiabilidade para profissionais, indústrias e residências.
+                    </p>
+                    <p>
+                        Ao longo de mais de 20 anos, consolidamos nossa posição como referência no mercado, 
+                        sempre priorizando a qualidade dos produtos, o atendimento especializado e a satisfação 
+                        total dos nossos clientes.
+                    </p>
+                    <p>
+                        Nossa trajetória é marcada pelo compromisso com a excelência, inovação constante 
+                        e parcerias sólidas com as principais marcas do setor elétrico.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="img/Noantek_1_96c94b9c8d.jpg" 
+                         alt="Nossa Equipe" class="img-fluid rounded shadow">
+                </div>
+            </div>
+            
+            <!-- Linha do Tempo -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="text-center mb-4">Nossa Trajetória</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">1998</div>
+                            <h4>Fundação da Noantek</h4>
+                            <p>Início das atividades com foco em materiais elétricos para construção civil.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2005</div>
+                            <h4>Expansão para o Mercado Industrial</h4>
+                            <p>Ampliação do portfólio para atender às demandas do setor industrial.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2012</div>
+                            <h4>Certificação ISO 9001</h4>
+                            <p>Implementação do sistema de gestão da qualidade e obtenção da certificação.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2018</div>
+                            <h4>20 Anos no Mercado</h4>
+                            <p>Celebração de duas décadas de sucesso e confiança no mercado.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2023</div>
+                            <h4>Expansão Digital</h4>
+                            <p>Lançamento de nova plataforma online e modernização dos processos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Valores e Missão -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="text-center mb-4">Nossos Valores</h2>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="values-card">
+                        <div class="values-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Qualidade</h4>
+                        <p>Compromisso com produtos certificados e de alta performance, garantindo segurança e durabilidade em todas as soluções.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="values-card">
+                        <div class="values-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Atendimento</h4>
+                        <p>Equipe especializada e treinada para oferecer suporte técnico e comercial de excelência aos nossos clientes.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="values-card">
+                        <div class="values-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h4>Inovação</h4>
+                        <p>Busca constante por novas tecnologias e soluções que atendam às demandas do mercado em evolução.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Estatísticas -->
+            <div class="row text-center mb-5">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-number">25+</div>
+                    <div class="stats-label">Anos de Experiência</div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-number">1500+</div>
+                    <div class="stats-label">Clientes Satisfeitos</div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-number">50+</div>
+                    <div class="stats-label">Marcas Parceiras</div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-number">5000+</div>
+                    <div class="stats-label">Produtos em Catálogo</div>
+                </div>
+            </div>
+            
+            <!-- Equipe -->
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="text-center mb-4">Nossa Equipe</h2>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-member">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Diretor Comercial" class="team-photo">
+                        <h4>Carlos Silva</h4>
+                        <p class="text-primary">Diretor Comercial</p>
+                        <p>15 anos de experiência no setor elétrico, especializado em gestão de vendas e relacionamento com clientes.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-member">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Gerente Técnica" class="team-photo">
+                        <h4>Ana Rodrigues</h4>
+                        <p class="text-primary">Gerente Técnica</p>
+                        <p>Engenheira eletricista com 12 anos de atuação, responsável pelo suporte técnico e qualidade dos produtos.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-member">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda5ee70a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Coordenador de Logística" class="team-photo">
+                        <h4>Miguel Santos</h4>
+                        <p class="text-primary">Coordenador de Logística</p>
+                        <p>10 anos de experiência em supply chain, garantindo entregas rápidas e eficientes para nossos clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO MARCAS DETALHADA -->
+    <section id="marcas" class="brands-detailed-section">
+        <div class="container">
+            <h1 class="text-center mb-5 title-bar">Nossas Marcas Parceiras</h1>
+            <p class="text-center lead mb-5">Trabalhamos com as melhores marcas do mercado para garantir qualidade e confiabilidade</p>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="brand-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/WEG_logo_%282020%29.svg/2560px-WEG_logo_%282020%29.svg.png" 
+                             alt="WEG" class="brand-logo-large">
+                        <h4>WEG</h4>
+                        <p class="brand-description">Líder global em equipamentos elétricos, motores e automação industrial com mais de 60 anos de experiência.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Motores</span>
+                            <span class="badge bg-primary me-2">Automação</span>
+                            <span class="badge bg-primary">Painéis</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="brand-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Siemens-logo.svg/2560px-Siemens-logo.svg.png" 
+                             alt="Siemens" class="brand-logo-large">
+                        <h4>Siemens</h4>
+                        <p class="brand-description">Tecnologia de ponta em automação, digitalização e produtos elétricos para indústria e infraestrutura.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Automação</span>
+                            <span class="badge bg-primary me-2">Disjuntores</span>
+                            <span class="badge bg-primary">Comando</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="brand-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Schneider_Electric_2015_logo.svg/2560px-Schneider_Electric_2015_logo.svg.png" 
+                             alt="Schneider Electric" class="brand-logo-large">
+                        <h4>Schneider Electric</h4>
+                        <p class="brand-description">Especialista global em gestão de energia e automação, oferecendo soluções eficientes e sustentáveis.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Quadros</span>
+                            <span class="badge bg-primary me-2">Dispositivos</span>
+                            <span class="badge bg-primary">CLP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="brand-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Prysmian_Group.png/800px-Prysmian_Group.png" 
+                             alt="Prysmian" class="brand-logo-large">
+                        <h4>Prysmian</h4>
+                        <p class="brand-description">Líder mundial em cabos para energia e telecomunicações, com produtos de alta qualidade e durabilidade.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Cabos</span>
+                            <span class="badge bg-primary me-2">Fios</span>
+                            <span class="badge bg-primary">Energia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="brand-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/3M_logo.svg/2560px-3M_logo.svg.png" 
+                             alt="3M" class="brand-logo-large">
+                        <h4>3M</h4>
+                        <p class="brand-description">Inovação em produtos elétricos, fitas isolantes, conectividade e soluções para o setor elétrico.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Fitas</span>
+                            <span class="badge bg-primary me-2">Conectores</span>
+                            <span class="badge bg-primary">Isolação</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="brand-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/ABB_logo.svg/2560px-ABB_logo.svg.png" 
+                             alt="ABB" class="brand-logo-large">
+                        <h4>ABB</h4>
+                        <p class="brand-description">Tecnologias pioneiras em eletrificação, robótica, automação e motion para diversos setores industriais.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Drives</span>
+                            <span class="badge bg-primary me-2">Contatores</span>
+                            <span class="badge bg-primary">Automação</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#contactos" class="btn btn-custom btn-lg">Torne-se um Parceiro</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PRODUTOS -->
+    <section id="produtos" class="products-section">
+        <div class="container">
+            <h1 class="text-center mb-4 title-bar">Nossos Produtos</h1>
+            <p class="text-center lead mb-5">Encontre os melhores materiais elétricos para suas necessidades</p>
+            
+            <!-- Filtros e Informações -->
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="filter-section">
+                        <h5 class="filter-title">Filtrar por Categoria</h5>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="filter-cabos">
+                            <label class="form-check-label" for="filter-cabos">
+                                Cabos e Fios
+                            </label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="filter-dispositivos">
+                            <label class="form-check-label" for="filter-dispositivos">
+                                Dispositivos
+                            </label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="filter-quadros">
+                            <label class="form-check-label" for="filter-quadros">
+                                Quadros Elétricos
+                            </label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="filter-iluminacao">
+                            <label class="form-check-label" for="filter-iluminacao">
+                                Iluminação
+                            </label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="filter-ferramentas">
+                            <label class="form-check-label" for="filter-ferramentas">
+                                Ferramentas
+                            </label>
+                        </div>
+                        <button class="btn btn-custom w-100 mt-3">Aplicar Filtros</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-9">
+                    <div class="results-info d-flex justify-content-between align-items-center">
+                        <p>Mostrando <strong>12</strong> de <strong>150</strong> produtos</p>
+                        <div class="d-flex align-items-center">
+                            <label for="sort" class="me-2">Ordenar por:</label>
+                            <select class="form-select form-select-sm" id="sort" style="width: auto;">
+                                <option selected>Mais Relevantes</option>
+                                <option>Menor Preço</option>
+                                <option>Maior Preço</option>
+                                <option>Nome A-Z</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Grade de Produtos -->
+                    <div class="row" id="products-grid">
+                        <!-- Produtos serão inseridos aqui via JavaScript -->
+                    </div>
+                    
+                    <!-- Paginação -->
+                    <div class="pagination-container">
+                        <nav aria-label="Navegação de páginas">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item disabled">
+                                    <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Anterior</a>
+                                </li>
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                <li class="page-item"><a class="page-link" href="#">4</a></li>
+                                <li class="page-item"><a class="page-link" href="#">5</a></li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#">Próxima</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO NOTÍCIAS -->
+    <section id="noticias" class="news-section section-dark">
+        <div class="container">
+            <h1 class="text-center mb-5 title-bar">Notícias e Atualizações</h1>
+            <p class="text-center lead mb-5">Fique por dentro das novidades do setor elétrico e da Noantek</p>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Novas Tecnologias" class="news-card-img">
+                        <div class="news-card-body">
+                            <div class="news-date">15 de Novembro, 2023</div>
+                            <div class="news-category">Tecnologia</div>
+                            <h3 class="news-title">Novas Tecnologias em Eficiência Energética</h3>
+                            <p class="news-excerpt">Conheça as últimas inovações em materiais elétricos que prometem revolucionar a eficiência energética nas instalações residenciais e industriais.</p>
+                            <a href="#" class="news-link">Ler mais <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Parceria WEG" class="news-card-img">
+                        <div class="news-card-body">
+                            <div class="news-date">8 de Novembro, 2023</div>
+                            <div class="news-category">Parcerias</div>
+                            <h3 class="news-title">Noantek Anova Parceria com a WEG</h3>
+                            <p class="news-excerpt">Estamos orgulhosos em anunciar nossa nova parceria com a WEG, ampliando nosso portfólio com motores e equipamentos de alta performance.</p>
+                            <a href="#" class="news-link">Ler mais <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <img src="img/abb-s200-2pole-c.png" 
+                             alt="Normas de Segurança" class="news-card-img">
+                        <div class="news-card-body">
+                            <div class="news-date">1 de Novembro, 2023</div>
+                            <div class="news-category">Segurança</div>
+                            <h3 class="news-title">Atualizações nas Normas de Segurança Elétrica</h3>
+                            <p class="news-excerpt">As novas normas ABNT trazem importantes mudanças para instalações elétricas. Saiba como se adequar e garantir a segurança.</p>
+                            <a href="#" class="news-link">Ler mais <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Treinamento Técnico" class="news-card-img">
+                        <div class="news-card-body">
+                            <div class="news-date">25 de Outubro, 2023</div>
+                            <div class="news-category">Eventos</div>
+                            <h3 class="news-title">Workshop de Instalações Elétricas Prediais</h3>
+                            <p class="news-excerpt">Participe do nosso workshop gratuito sobre as melhores práticas em instalações elétricas prediais. Inscrições abertas!</p>
+                            <a href="#" class="news-link">Ler mais <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <img src="https://images.unsplash.com/photo-1581093458791-8a6b6d47d0e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Sustentabilidade" class="news-card-img">
+                        <div class="news-card-body">
+                            <div class="news-date">18 de Outubro, 2023</div>
+                            <div class="news-category">Sustentabilidade</div>
+                            <h3 class="news-title">Noantek Adota Práticas Sustentáveis</h3>
+                            <p class="news-excerpt">Implementamos novas práticas de sustentabilidade em nossa operação, reduzindo impacto ambiental e promovendo economia circular.</p>
+                            <a href="#" class="news-link">Ler mais <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <img src="https://images.unsplash.com/photo-1581092580497-e153d97c5ae0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Lançamento Produtos" class="news-card-img">
+                        <div class="news-card-body">
+                            <div class="news-date">10 de Outubro, 2023</div>
+                            <div class="news-category">Produtos</div>
+                            <h3 class="news-title">Nova Linha de Disjuntores Digitais</h3>
+                            <p class="news-excerpt">Lançamos uma nova linha de disjuntores digitais com monitoramento remoto e maior precisão na proteção de circuitos.</p>
+                            <a href="#" class="news-link">Ler mais <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary btn-lg">Ver Todas as Notícias</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTACTOS - APENAS FORMULÁRIO -->
+    <section id="contactos" class="content-section">
+        <div class="container">
+            <h1 class="text-center mb-5 title-bar">Contactos</h1>
+            
+            <div class="row">
+                <div class="col-12">
+                    <!-- Formulário de Contacto -->
+                    <div class="contact-form">
+                        <h3 class="text-center mb-4">Envie-nos uma Mensagem</h3>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="nome" class="form-label">Nome Completo *</label>
+                                    <input type="text" class="form-control" id="nome" placeholder="Seu nome completo" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" placeholder="seu@email.com" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="telefone" class="form-label">Telefone</label>
+                                    <input type="tel" class="form-control" id="telefone" placeholder="(11) 99999-9999">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="assunto" class="form-label">Assunto *</label>
+                                    <select class="form-control" id="assunto" required>
+                                        <option value="">Selecione um assunto</option>
+                                        <option value="orcamento">Solicitar Orçamento</option>
+                                        <option value="duvida">Dúvida sobre Produtos</option>
+                                        <option value="suporte">Suporte Técnico</option>
+                                        <option value="parceria">Parceria Comercial</option>
+                                        <option value="outro">Outro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label">Mensagem *</label>
+                                <textarea class="form-control" id="mensagem" rows="5" placeholder="Descreva sua necessidade ou dúvida..." required></textarea>
+                            </div>
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="privacidade" required>
+                                <label class="form-check-label" for="privacidade">
+                                    Concordo com a política de privacidade e tratamento dos meus dados
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-custom form-submit-btn">
+                                <span class="me-2">Enviar Mensagem</span>
+                                <i class="bi bi-send"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé com Newsletter -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Newsletter no Footer -->
+            <div class="row footer-newsletter">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h5>Mantenha-se Atualizado</h5>
+                    <p class="mb-4">Receba as últimas novidades e promoções da Noantek no seu email</p>
+                    <form class="row g-3 justify-content-center">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control" placeholder="Seu melhor email" required>
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn w-100">Subscrever</button>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check text-center">
+                                <input class="form-check-input" type="checkbox" id="footerNewsletterCheck" required>
+                                <label class="form-check-label" for="footerNewsletterCheck">
+                                    Aceito receber comunicações da Noantek
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Conteúdo do Footer -->
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Noantek</h5>
+                    <p>Há mais de 20 anos fornecendo materiais elétricos de qualidade com segurança e confiabilidade.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#contactos">Contactos</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Produtos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Cabos e Fios</a></li>
+                        <li><a href="#">Quadros Elétricos</a></li>
+                        <li><a href="#">Dispositivos</a></li>
+                        <li><a href="#">Material de Instalação</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contato</h5>
+                    <address>
+                        <strong>Endereço:</strong><br>
+                        Av. das Instalações, 1234<br>
+                        Centro, São Paulo - SP<br>
+                        CEP: 01234-567<br>
+                        <strong>Telefone:</strong> (11) 3456-7890<br>
+                        <strong>WhatsApp:</strong> (11) 98765-4321<br>
+                        <strong>Email:</strong> contato@noantek.com.br
+                    </address>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Noantek. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script para scroll suave e highlight do menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            const backToTopButton = document.getElementById('backToTop');
+            
+            // Função para mostrar/ocultar o botão "Voltar ao Topo"
+            function toggleBackToTopButton() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            }
+            
+            // Função para rolar suavemente para o topo
+            function scrollToTop() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+            
+            // Event listener para o scroll da página
+            window.addEventListener('scroll', function() {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    if (pageYOffset >= sectionTop) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+                
+                // Controlar visibilidade do botão "Voltar ao Topo"
+                toggleBackToTopButton();
+            });
+
+            // Event listener para o botão "Voltar ao Topo"
+            backToTopButton.addEventListener('click', scrollToTop);
+
+            // Validação do formulário de contacto
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Simulação de envio
+                    const submitBtn = contactForm.querySelector('.form-submit-btn');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span>Enviando...';
+                    submitBtn.disabled = true;
+                    
+                    setTimeout(() => {
+                        alert('Mensagem enviada com sucesso! Entraremos em contacto em breve.');
+                        contactForm.reset();
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    }, 2000);
+                });
+            }
+            
+            // Dados dos produtos
+            const products = [
+                {
+                    id: 1,
+                    name: "Cabo Flexível 2,5mm² 100m",
+                    category: "Cabos e Fios",
+                    description: "Cabo flexível de cobre estanhado, isolamento em PVC, 2,5mm², 100 metros.",
+                    price: "R$ 189,90",
+                    image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 2,
+                    name: "Interruptor Simples 10A",
+                    category: "Dispositivos",
+                    description: "Interruptor simples 10A, branco, para embutir, marca Schneider.",
+                    price: "R$ 8,90",
+                    image: "https://images.unsplash.com/photo-1558618666-fcd25856e883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 3,
+                    name: "Disjuntor Bipolar 40A",
+                    category: "Dispositivos",
+                    description: "Disjuntor bipolar 40A, curva C, para quadro de distribuição ABB.",
+                    price: "#",
+                    image: src="img/Novo Projeto.PNG"
+                },
+                {
+                    id: 4,
+                    name: "Luminária LED Embutir 18W",
+                    category: "Iluminação",
+                    description: "Luminária LED para embutir, 18W, branco frio, IP44.",
+                    price: "#",
+                    image: "https://images.unsplash.com/photo-1558618666-fcd25856e883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 5,
+                    name: "Quadro de Distribuição 12M",
+                    category: "Quadros Elétricos",
+                    description: "Quadro de distribuição 12 módulos, plástico, branco, com tampa transparente.",
+                    price: "R$ 67,80",
+                    image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+
+                },
+                {
+                    id: 6,
+                    name: "Fita Isolante 19mm x 20m",
+                    category: "Material de Instalação",
+                    description: "Fita isolante PVC, 19mm de largura, 20 metros, preta.",
+                    price: "R$ 5,90",
+                    image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 7,
+                    name: "Tomada 2P+T 10A",
+                    category: "Dispositivos",
+                    description: "Tomada 2P+T 10A, branco, para embutir, com blindagem.",
+                    price: "R$ 12,50",
+                    image: "https://images.unsplash.com/photo-1558618666-fcd25856e883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 8,
+                    name: "Cabo Coaxial RG-6 100m",
+                    category: "Cabos e Fios",
+                    description: "Cabo coaxial RG-6, 100 metros, para TV e antenas.",
+                    price: "R$ 149,90",
+                    image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 9,
+                    name: "Lâmpada LED Bulbo 9W",
+                    category: "Iluminação",
+                    description: "Lâmpada LED bulbo, 9W, equivalente a 60W incandescente, branco quente.",
+                    price: "R$ 14,90",
+                    image: "https://images.unsplash.com/photo-1558618666-fcd25856e883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 10,
+                    name: "Alicate Amperímetro Digital",
+                    category: "Ferramentas",
+                    description: "Alicate amperímetro digital, true RMS, com função de detecção de tensão.",
+                    price: "R$ 289,00",
+                    image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 11,
+                    name: "Fio Rígido 1,5mm² 100m",
+                    category: "Cabos e Fios",
+                    description: "Fio rígido de cobre, 1,5mm², 100 metros, isolamento em PVC.",
+                    price: "R$ 89,90",
+                    image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                },
+                {
+                    id: 12,
+                    name: "Dimmer Rotativo 600W",
+                    category: "Dispositivos",
+                    description: "Dimmer rotativo para lâmpadas incandescentes e halógenas, 600W.",
+                    price: "R$ 38,50",
+                    image: "https://images.unsplash.com/photo-1558618666-fcd25856e883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                }
+            ];
+            
+            // Função para gerar produtos na página
+            function renderProducts() {
+                const productsGrid = document.getElementById('products-grid');
+                productsGrid.innerHTML = '';
+                
+                products.forEach(product => {
+                    const productCard = document.createElement('div');
+                    productCard.className = 'col-lg-4 col-md-6';
+                    productCard.innerHTML = `
+                        <div class="card product-card">
+                            <img src="${product.image}" class="card-img-top" alt="${product.name}">
+                            <div class="card-body">
+                                <div class="product-category">${product.category}</div>
+                                <h5 class="card-title">${product.name}</h5>
+                                <p class="card-text">${product.description}</p>
+                                <div class="card-price">${product.price}</div>
+                            </div>
+                            <div class="card-footer">
+                                <div class="d-flex justify-content-between">
+                                    <a href="#" class="btn btn-outline-primary">Detalhes</a>
+                                    <a href="#contactos" class="btn btn-custom">Orçamento</a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    productsGrid.appendChild(productCard);
+                });
+            }
+            
+            // Inicializar a página de produtos
+            renderProducts();
+            
+            // Adicionar funcionalidade de busca
+            const searchForm = document.querySelector('.search-form');
+            if (searchForm) {
+                searchForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const searchTerm = this.querySelector('.search-input').value;
+                    alert(`Buscando por: ${searchTerm}`);
+                    // Aqui você implementaria a lógica de busca real
+                });
+            }
+        });
+    </script>
+</body>
+</html>
